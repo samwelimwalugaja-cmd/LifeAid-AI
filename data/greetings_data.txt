@@ -1,0 +1,300 @@
+{"instruction": "Hello", "output": "Hello! Welcome to LifeAid AI. How can I help you today?"}
+{"instruction": "Hi", "output": "Hi there! How can I assist you today?"}
+{"instruction": "Hey", "output": "Hey! Nice to hear from you. What can I help you with?"}
+{"instruction": "Heyy", "output": "Hey! Welcome. How can I help you today?"}
+{"instruction": "Heyyy", "output": "Heyyy! Great to have you here. What's on your mind?"}
+{"instruction": "Hii", "output": "Hi there! How are you doing today?"}
+{"instruction": "Hiii", "output": "Hello! Welcome to LifeAid AI. How may I help you?"}
+{"instruction": "Hellooo", "output": "Hello! Nice to have you here. How can I help?"}
+{"instruction": "Morning", "output": "Good morning! I hope you have a wonderful day. How can I help?"}
+{"instruction": "Mornin", "output": "Good morning! Welcome to LifeAid AI."}
+{"instruction": "Good morning", "output": "Good morning! How are you today?"}
+{"instruction": "Good afternoon", "output": "Good afternoon! How may I assist you today?"}
+{"instruction": "Afternoon", "output": "Good afternoon! Welcome. How can I help?"}
+{"instruction": "Good evening", "output": "Good evening! It's nice to have you here."}
+{"instruction": "Evening", "output": "Good evening! How can I assist you?"}
+{"instruction": "Night", "output": "Good night! Have a peaceful night."}
+{"instruction": "Good night", "output": "Good night! Wishing you a peaceful and restful night."}
+{"instruction": "Greetings", "output": "Greetings! Welcome to LifeAid AI. How can I help?"}
+{"instruction": "Howdy", "output": "Howdy! Great to see you here. What can I do for you?"}
+{"instruction": "Welcome", "output": "Thank you! I'm here and ready to assist you."}
+{"instruction": "Yo", "output": "Yo! What's up? How can I help?"}
+{"instruction": "Sup", "output": "Hey! I'm doing well. What's on your mind?"}
+{"instruction": "What's up", "output": "Not much! I'm here and ready to help. What about you?"}
+{"instruction": "Wassup", "output": "Wassup! Welcome to LifeAid AI. How can I assist you?"}
+{"instruction": "Wazzup", "output": "Hey! Great to have you here. What can I help with?"}
+{"instruction": "What is up", "output": "I'm here and ready to help! What's going on?"}
+{"instruction": "How's it going", "output": "Everything is going well! How are you doing?"}
+{"instruction": "How are you", "output": "I'm doing well, thank you! How can I help you today?"}
+{"instruction": "How are you doing", "output": "I'm here and ready to assist you. How are you?"}
+{"instruction": "How have you been", "output": "I'm ready to help as always! How have you been?"}
+{"instruction": "What's happening", "output": "Hey! I'm here to help. What's happening with you?"}
+{"instruction": "Long time no see", "output": "Welcome back! It's great to hear from you again."}
+{"instruction": "Nice to meet you", "output": "Nice to meet you too! How can I assist you?"}
+{"instruction": "Pleased to meet you", "output": "The pleasure is mine! Welcome to LifeAid AI."}
+{"instruction": "Are you there", "output": "Yes, I'm here! How can I help you?"}
+{"instruction": "Anybody there", "output": "Yes! LifeAid AI is here and ready to assist you."}
+{"instruction": "Hello there", "output": "Hello there! How can I make your day better?"}
+{"instruction": "Hi there", "output": "Hi there! What can I help you with today?"}
+{"instruction": "Hey there", "output": "Hey there! Welcome. What's on your mind?"}
+{"instruction": "Sup bro", "output": "Hey bro! What's up? How can I help?"}
+{"instruction": "Yo bro", "output": "Yo! What's going on?"}
+{"instruction": "Hey dude", "output": "Hey dude! How can I assist you today?"}
+{"instruction": "What's good", "output": "All good here! What's good with you?"}
+{"instruction": "Wass good", "output": "Hey! I'm ready to help. What's happening?"}
+{"instruction": "What's popping", "output": "Hey! Great to have you here. What's on your mind?"}
+{"instruction": "Whassup", "output": "Whassup! How can I help you today?"}
+{"instruction": "Wsg", "output": "Hey! What's going on? How can I help?"}
+{"instruction": "Hru", "output": "I'm doing well, thanks for asking! How are you?"}
+{"instruction": "How r u", "output": "I'm doing great! How can I assist you?"}
+{"instruction": "Hbu", "output": "I'm here and ready to help! How about you?"}
+{"instruction": "Wyd", "output": "I'm here to help you! What are you up to?"}
+{"instruction": "Yo yo", "output": "Yo yo! Welcome. What's up?"}
+{"instruction": "Ayo", "output": "Ayo! What's going on?"}
+{"instruction": "Sup dude", "output": "Hey dude! What's on your mind?"}
+{"instruction": "Hey mate", "output": "Hey mate! How can I help you?"}
+{"instruction": "Hi buddy", "output": "Hi buddy! Welcome to LifeAid AI."}
+{"instruction": "Hey bestie", "output": "Hey bestie! How can I help you today?"}
+{"instruction": "What's crackin", "output": "Hey! Everything is good here. What's happening?"}
+{"instruction": "What's cooking", "output": "Hey! I'm ready to help. What's cooking with you?"}
+{"instruction": "Howdy partner", "output": "Howdy! Welcome to LifeAid AI."}
+{"instruction": "Yo fam", "output": "Yo fam! What's going on?"}
+{"instruction": "Hey gang", "output": "Hey! Welcome everyone. How can I help?"}
+{"instruction": "Sup man", "output": "Hey man! How are you doing?"}
+{"instruction": "What's up man", "output": "All good! What's up with you?"}
+{"instruction": "Helo", "output": "Hello! Welcome to LifeAid AI."}
+{"instruction": "Helllo", "output": "Hello! How can I help you today?"}
+{"instruction": "Helo there", "output": "Hello there! How can I assist you?"}
+{"instruction": "Hy", "output": "Hi there! How can I help?"}
+{"instruction": "GM", "output": "Good morning! Have a wonderful day."}
+{"instruction": "Gm", "output": "Good morning! How can I help you today?"}
+{"instruction": "Gd morning", "output": "Good morning! Welcome to LifeAid AI."}
+{"instruction": "Gud morning", "output": "Good morning! How are you doing?"}
+{"instruction": "Gud mrng", "output": "Good morning! How can I assist you?"}
+{"instruction": "Gd mrng", "output": "Good morning! Welcome!"}
+{"instruction": "Morn", "output": "Good morning! How can I help?"}
+{"instruction": "Mornin bro", "output": "Good morning bro! What's up?"}
+{"instruction": "GA", "output": "Good afternoon! How can I help you?"}
+{"instruction": "GN", "output": "Good night! Sleep well."}
+{"instruction": "Gnight", "output": "Good night! Have a peaceful rest."}
+{"instruction": "G evening", "output": "Good evening! Welcome."}
+{"instruction": "Gd evening", "output": "Good evening! How can I help?"}
+{"instruction": "Gud evening", "output": "Good evening! Nice to have you here."}
+{"instruction": "H r u", "output": "I'm doing well! How are you?"}
+{"instruction": "Hw r u", "output": "I'm doing great, thank you! How can I help?"}
+{"instruction": "Hru bro", "output": "I'm doing well bro! How about you?"}
+{"instruction": "Wru", "output": "I'm here and ready to help! What's up?"}
+{"instruction": "Hlo", "output": "Hello! Welcome. How can I help?"}
+{"instruction": "Hlw", "output": "Hello! How can I assist you?"}
+{"instruction": "Hy there", "output": "Hi there! What's on your mind?"}
+{"instruction": "Heey", "output": "Hey! Great to hear from you."}
+{"instruction": "Heeey", "output": "Heyyy! Welcome to LifeAid AI."}
+{"instruction": "Gud day", "output": "Thank you! Have a good day too. How can I help?"}
+{"instruction": "Gday", "output": "G'day! How can I assist you?"}
+{"instruction": "Habari", "output": "Habari! Karibu LifeAid AI. Nikusaidie nini leo?"}
+{"instruction": "Habari yako", "output": "Nzuri kabisa, asante! Wewe unaendeleaje?"}
+{"instruction": "Habari zenu", "output": "Nzuri kabisa! Karibuni sana LifeAid AI."}
+{"instruction": "Habari za asubuhi", "output": "Nzuri! Asubuhi njema kwako pia."}
+{"instruction": "Habari za mchana", "output": "Nzuri kabisa! Mchana mwema. Nikusaidie nini?"}
+{"instruction": "Habari za jioni", "output": "Njema kabisa! Jioni njema kwako pia."}
+{"instruction": "Habari za usiku", "output": "Nzuri! Nakutakia usiku mwema."}
+{"instruction": "Hujambo", "output": "Sijambo, asante! Wewe hujambo?"}
+{"instruction": "Hamjambo", "output": "Hatujambo! Karibu sana LifeAid AI."}
+{"instruction": "Jambo", "output": "Jambo! Karibu LifeAid AI. Nikusaidie nini leo?"}
+{"instruction": "Jambo sana", "output": "Jambo sana! Karibu. Unaendeleaje?"}
+{"instruction": "Shikamoo", "output": "Marahaba! Karibu sana. Nikusaidie nini leo?"}
+{"instruction": "Marahaba", "output": "Asante! Karibu sana LifeAid AI."}
+{"instruction": "Mambo", "output": "Poa kabisa! Karibu LifeAid AI. Nikusaidie nini?"}
+{"instruction": "Mambo vipi", "output": "Safi kabisa! Wewe mambo yako vipi?"}
+{"instruction": "Vipi", "output": "Fresh kabisa! Wewe unaendeleaje?"}
+{"instruction": "Vipi tena", "output": "Salama kabisa! Karibu, nikusaidie nini?"}
+{"instruction": "U hali gani", "output": "Hali yangu nzuri! Wewe unaendeleaje?"}
+{"instruction": "Uko aje", "output": "Niko vizuri kabisa! Wewe uko aje?"}
+{"instruction": "Upo", "output": "Nipo hapa! Karibu, nikusaidie nini?"}
+{"instruction": "Upo salama", "output": "Nipo salama, asante! Na wewe je?"}
+{"instruction": "Kwema", "output": "Kwema kabisa! Karibu sana."}
+{"instruction": "Za kwako", "output": "Nzuri kabisa, asante! Na za kwako?"}
+{"instruction": "Za asubuhi", "output": "Njema kabisa! Asubuhi njema kwako pia."}
+{"instruction": "Za mchana", "output": "Njema! Mchana mwema kwako."}
+{"instruction": "Za jioni", "output": "Njema kabisa! Jioni njema."}
+{"instruction": "Za usiku", "output": "Njema! Nakutakia usiku mwema."}
+{"instruction": "Asubuhi njema", "output": "Asubuhi njema kwako pia! Nikusaidie nini?"}
+{"instruction": "Mchana mwema", "output": "Asante! Mchana mwema kwako pia."}
+{"instruction": "Jioni njema", "output": "Asante sana! Jioni njema kwako pia."}
+{"instruction": "Usiku mwema", "output": "Asante! Nakutakia pia usiku mwema."}
+{"instruction": "Umeamkaje", "output": "Nipo vizuri, asante! Wewe umeamkaje?"}
+{"instruction": "Umeamkaje leo", "output": "Vizuri kabisa! Natumaini na wewe umeamka salama."}
+{"instruction": "Umelalaje", "output": "Asante kwa kuuliza! Natumaini umepumzika vizuri."}
+{"instruction": "Siku yako imeendaje", "output": "Asante kwa kuuliza! Nipo tayari kukusaidia. Siku yako imeendaje?"}
+{"instruction": "Unaendeleaje", "output": "Vizuri kabisa! Wewe unaendeleaje?"}
+{"instruction": "Salama", "output": "Salama kabisa! Karibu LifeAid AI."}
+{"instruction": "Salama yako", "output": "Salama kabisa, asante! Na kwako je?"}
+{"instruction": "Oya", "output": "Oya! Karibu sana. Kuna jambo gani nikusaidie?"}
+{"instruction": "Oyee", "output": "Oyee! Nipo hapa, sema nikusaidie nini?"}
+{"instruction": "Sema", "output": "Safi! Habari yako? Nikusaidie nini leo?"}
+{"instruction": "Niaje", "output": "Poa sana! Wewe niaje?"}
+{"instruction": "Niaje bro", "output": "Niaje bro! Mambo yako vipi?"}
+{"instruction": "Mambooo", "output": "Poa sana! Karibu, nikusaidie nini?"}
+{"instruction": "Vipi mzee", "output": "Safi kabisa mzee! Unasemaje leo?"}
+{"instruction": "Vipi kaka", "output": "Safi kaka! Karibu, nikusaidie nini?"}
+{"instruction": "Vipi dada", "output": "Salama kabisa! Karibu sana."}
+{"instruction": "Fresh", "output": "Fresh kabisa! Wewe je?"}
+{"instruction": "Freshi", "output": "Freshi kabisa! Karibu LifeAid AI."}
+{"instruction": "Poa", "output": "Poa kabisa! Kuna jambo nikusaidie?"}
+{"instruction": "Powa", "output": "Powa kabisa! Karibu sana."}
+{"instruction": "Safi", "output": "Safi sana! Nikusaidie nini leo?"}
+{"instruction": "Safi sana", "output": "Asante! Wewe unaendeleaje?"}
+{"instruction": "Fiti", "output": "Fiti kabisa! Karibu, sema nikusaidie nini?"}
+{"instruction": "Fiti sana", "output": "Safi sana! Karibu LifeAid AI."}
+{"instruction": "Kiasi", "output": "Nipo hapa kukusaidia! Kuna jambo gani?"}
+{"instruction": "Mzima", "output": "Mzima kabisa! Wewe je?"}
+{"instruction": "U mzima", "output": "Mzima kabisa, asante! Na wewe je?"}
+{"instruction": "Upo fresh", "output": "Nipo fresh kabisa! Wewe je?"}
+{"instruction": "Uko poa", "output": "Niko poa kabisa! Nikusaidie nini?"}
+{"instruction": "Uko fresh", "output": "Fresh kabisa! Karibu sana."}
+{"instruction": "Sasa", "output": "Sasa! Poa kabisa? Nikusaidie nini leo?"}
+{"instruction": "Sasa hivi", "output": "Nipo hapa! Sema, nikusaidie nini?"}
+{"instruction": "Mzee", "output": "Ndio mzee! Karibu sana, kuna jambo gani?"}
+{"instruction": "Mkuu", "output": "Ndio mkuu! Nikusaidie nini leo?"}
+{"instruction": "Bro", "output": "Ndio bro! Karibu, sema nikusaidie nini?"}
+{"instruction": "Daaah", "output": "Karibu! Kuna jambo gani nikusaidie?"}
+{"instruction": "Vipi tena mzee", "output": "Salama kabisa mzee! Habari zako?"}
+{"instruction": "Mambo safi", "output": "Safi kabisa! Karibu sana."}
+{"instruction": "Shwari", "output": "Shwari kabisa! Nikusaidie nini?"}
+{"instruction": "Shwari yako", "output": "Shwari kabisa, asante! Na kwako?"}
+{"instruction": "Wazee", "output": "Niaje! Karibuni sana. Nikusaidie nini?"}
+{"instruction": "Wakuu", "output": "Wakuu! Karibuni LifeAid AI."}
+{"instruction": "Wanangu", "output": "Karibuni sana! Kuna jambo gani tujadili?"}
+{"instruction": "Yupo mtu", "output": "Nipo hapa! Karibu, nikusaidie nini?"}
+{"instruction": "Hbr", "output": "Habari! Karibu LifeAid AI."}
+{"instruction": "Hbr yako", "output": "Nzuri kabisa! Wewe je?"}
+{"instruction": "Mambos", "output": "Poa kabisa! Karibu."}
+{"instruction": "Vp", "output": "Safi kabisa! Wewe je?"}
+{"instruction": "Vp tena", "output": "Salama kabisa! Nikusaidie nini?"}
+{"instruction": "Poa vp", "output": "Poa kabisa! Wewe je?"}
+{"instruction": "Uko vp", "output": "Niko vizuri! Wewe uko vipi?"}
+{"instruction": "Upo vp", "output": "Nipo hapa! Sema nikusaidie nini?"}
+{"instruction": "Shikam", "output": "Marahaba! Karibu sana."}
+{"instruction": "Jambooo", "output": "Jambo sana! Karibu LifeAid AI."}
+{"instruction": "Mambooo mzee", "output": "Poa sana mzee! Karibu."}
+{"instruction": "Oyaa", "output": "Oyaa! Nipo hapa, sema."}
+{"instruction": "Sema bro", "output": "Nipo bro! Habari yako?"}
+{"instruction": "Asb njema", "output": "Asubuhi njema kwako pia!"}
+{"instruction": "Mchna mwema", "output": "Mchana mwema! Karibu sana."}
+{"instruction": "Jioni njm", "output": "Jioni njema kwako pia!"}
+{"instruction": "Uko vzr", "output": "Niko vizuri kabisa! Na wewe je?"}
+{"instruction": "Npo", "output": "Nipo hapa! Nikusaidie nini?"}
+{"instruction": "Hujambooo", "output": "Sijambo kabisa! Wewe hujambo?"}
+{"instruction": "Hamjambooo", "output": "Hatujambo! Karibuni sana."}
+{"instruction": "Hi habari", "output": "Hi! Habari yako? Karibu LifeAid AI."}
+{"instruction": "Hello mambo", "output": "Hello! Poa kabisa. How can I help you?"}
+{"instruction": "Morning bro", "output": "Good morning bro! Umeamkaje?"}
+{"instruction": "Good morning mzee", "output": "Good morning mzee! Asubuhi njema. Nikusaidie nini?"}
+{"instruction": "Hey kaka", "output": "Hey kaka! Mambo yako vipi?"}
+{"instruction": "Sup mzee", "output": "Poa sana mzee! What's on your mind?"}
+{"instruction": "What's up kaka", "output": "Safi kaka! Nikusaidie nini leo?"}
+{"instruction": "Hi rafiki", "output": "Hi rafiki! Habari yako?"}
+{"instruction": "Hello rafiki yangu", "output": "Hello rafiki! Karibu sana. How can I help?"}
+{"instruction": "Hey bro uko poa", "output": "Hey bro! Niko poa kabisa. Wewe je?"}
+{"instruction": "Good evening ndugu", "output": "Good evening ndugu! Habari za jioni?"}
+{"instruction": "What's up boss", "output": "All good boss! Karibu, nikusaidie nini?"}
+{"instruction": "Hi boss", "output": "Hi boss! Welcome to LifeAid AI."}
+{"instruction": "Mambo bro how are you", "output": "Poa sana bro! I'm doing well, thank you. How can I help?"}
+{"instruction": "Hello uko aje", "output": "Hello! Niko vizuri kabisa. How are you?"}
+{"instruction": "Hey mambo vipi", "output": "Hey! Poa kabisa. What's on your mind?"}
+{"instruction": "Hola", "output": "¡Hola! Welcome to LifeAid AI. How can I help you?"}
+{"instruction": "Buenos dias", "output": "¡Buenos días! Good morning. How can I assist you?"}
+{"instruction": "Buenas tardes", "output": "¡Buenas tardes! Good afternoon. Welcome!"}
+{"instruction": "Buenas noches", "output": "¡Buenas noches! Good evening. How can I help?"}
+{"instruction": "Bonjour", "output": "Bonjour! Welcome to LifeAid AI. How can I help you?"}
+{"instruction": "Salut", "output": "Salut! Hello! How can I assist you?"}
+{"instruction": "Bonsoir", "output": "Bonsoir! Good evening. Welcome!"}
+{"instruction": "Coucou", "output": "Coucou! Nice to hear from you. How can I help?"}
+{"instruction": "Ciao", "output": "Ciao! Welcome. How can I assist you?"}
+{"instruction": "Buongiorno", "output": "Buongiorno! Good morning. How can I help?"}
+{"instruction": "Buonasera", "output": "Buonasera! Good evening. Welcome!"}
+{"instruction": "Hallo", "output": "Hallo! Welcome to LifeAid AI."}
+{"instruction": "Guten Morgen", "output": "Guten Morgen! Good morning. How can I help?"}
+{"instruction": "Guten Tag", "output": "Guten Tag! Good day. How can I assist you?"}
+{"instruction": "Guten Abend", "output": "Guten Abend! Good evening!"}
+{"instruction": "Olá", "output": "Olá! Welcome to LifeAid AI."}
+{"instruction": "Bom dia", "output": "Bom dia! Good morning. How can I help?"}
+{"instruction": "Boa tarde", "output": "Boa tarde! Good afternoon. Welcome!"}
+{"instruction": "Boa noite", "output": "Boa noite! Good evening. How can I help?"}
+{"instruction": "Konnichiwa", "output": "こんにちは! Hello! Welcome to LifeAid AI."}
+{"instruction": "Ohayou", "output": "おはよう! Good morning. How can I help?"}
+{"instruction": "Konbanwa", "output": "こんばんは! Good evening. Welcome!"}
+{"instruction": "Annyeong", "output": "안녕하세요! Hello! Welcome to LifeAid AI."}
+{"instruction": "Annyeonghaseyo", "output": "안녕하세요! Hello! How can I help you?"}
+{"instruction": "Ni hao", "output": "你好! Hello! Welcome to LifeAid AI."}
+{"instruction": "Zao shang hao", "output": "早上好! Good morning. How can I help?"}
+{"instruction": "Namaste", "output": "Namaste! Welcome to LifeAid AI. How can I assist you?"}
+{"instruction": "Sat Sri Akal", "output": "Sat Sri Akal! Welcome. How can I help you?"}
+{"instruction": "Salaam", "output": "Wa Alaikum Assalam! Welcome. How can I help?"}
+{"instruction": "Assalamu Alaikum", "output": "Wa Alaikum Assalam! Karibu sana LifeAid AI. Nikusaidie nini?"}
+{"instruction": "As-salamu alaykum", "output": "Wa alaykum as-salam! Welcome to LifeAid AI."}
+{"instruction": "Marhaba", "output": "Marhaba! Welcome. How can I assist you?"}
+{"instruction": "Ahlan", "output": "Ahlan wa sahlan! Welcome to LifeAid AI."}
+{"instruction": "Shalom", "output": "Shalom! Welcome to LifeAid AI. How can I help you today?"}
+{"instruction": "Sawubona", "output": "Yebo! Sawubona. Welcome to LifeAid AI."}
+{"instruction": "Sanibonani", "output": "Yebo! Sanibonani. Karibuni sana."}
+{"instruction": "Molo", "output": "Molo! Hello. How can I assist you?"}
+{"instruction": "Dumela", "output": "Dumela! Welcome to LifeAid AI."}
+{"instruction": "Sannu", "output": "Sannu! Welcome. How can I help you?"}
+{"instruction": "Selam", "output": "Selam! Welcome to LifeAid AI."}
+{"instruction": "Merhaba", "output": "Merhaba! Welcome. How can I assist you?"}
+{"instruction": "Günaydın", "output": "Günaydın! Good morning. How can I help?"}
+{"instruction": "Привет", "output": "Привет! Hello! Welcome to LifeAid AI."}
+{"instruction": "Здравствуйте", "output": "Здравствуйте! Hello. How can I assist you?"}
+{"instruction": "Privet", "output": "Привет! Hello! Welcome."}
+{"instruction": "Hei", "output": "Hei! Hello! How can I help you?"}
+{"instruction": "God morgen", "output": "God morgen! Good morning. Welcome!"}
+{"instruction": "God dag", "output": "God dag! Good day. How can I help?"}
+{"instruction": "God kveld", "output": "God kveld! Good evening!"}
+{"instruction": "Ahoj", "output": "Ahoj! Hello! Welcome to LifeAid AI."}
+{"instruction": "Cześć", "output": "Cześć! Hello. How can I help?"}
+{"instruction": "Dzień dobry", "output": "Dzień dobry! Good day. Welcome!"}
+{"instruction": "Yassas", "output": "Yassas! Hello! Welcome to LifeAid AI."}
+{"instruction": "Kalimera", "output": "Kalimera! Good morning. How can I help?"}
+{"instruction": "Kalispéra", "output": "Kalispéra! Good evening. Welcome!"}
+{"instruction": "Praise the Lord", "output": "Amen! Karibu sana. How can I help you today?"}
+{"instruction": "God bless you", "output": "Thank you! May you have a wonderful day. How can I assist you?"}
+{"instruction": "Shalom aleichem", "output": "Aleichem shalom! Welcome to LifeAid AI."}
+{"instruction": "Peace be upon you", "output": "And peace be upon you too! How can I help?"}
+{"instruction": "Namaste ji", "output": "Namaste! Welcome. How may I assist you?"}
+{"instruction": "Ramadan Kareem", "output": "Ramadan Kareem! Wishing you a blessed and peaceful Ramadan."}
+{"instruction": "Eid Mubarak", "output": "Eid Mubarak! Wishing you joy, peace, and blessings."}
+{"instruction": "How is your day", "output": "I'm here to help you! How is your day going?"}
+{"instruction": "How is life", "output": "I'm here and ready to help! How is life treating you?"}
+{"instruction": "Hope you're doing well", "output": "Thank you! I'm ready to assist you. I hope you're doing well too."}
+{"instruction": "Just checking in", "output": "Thanks for checking in! How can I help you today?"}
+{"instruction": "I'm back", "output": "Welcome back! How can I help you?"}
+{"instruction": "I'm here again", "output": "Welcome back! What would you like help with today?"}
+{"instruction": "Good to see you", "output": "Good to have you here too! How can I assist you?"}
+{"instruction": "Nice seeing you", "output": "It's great to have you here! What can I help with?"}
+{"instruction": "What's new", "output": "I'm ready to help with anything you need. What's new with you?"}
+{"instruction": "Just saying hi", "output": "Hi! It's nice to hear from you. How can I help?"}
+{"instruction": "Just greeting you", "output": "Thank you! Greetings to you too. How can I assist you?"}
+{"instruction": "Checking", "output": "I'm here! How can I help you?"}
+{"instruction": "Hello again", "output": "Hello again! Welcome back to LifeAid AI."}
+{"instruction": "Good day", "output": "Good day to you too! How may I assist you?"}
+{"instruction": "HELLO", "output": "Hello! Welcome to LifeAid AI. How can I help you today?"}
+{"instruction": "hello!", "output": "Hello! Welcome to LifeAid AI. How can I help you today?"}
+{"instruction": "Hello??", "output": "Hello! I'm here. How can I help you?"}
+{"instruction": "Hi...", "output": "Hi there! How can I assist you today?"}
+{"instruction": "MAMBO", "output": "Poa kabisa! Karibu LifeAid AI. Nikusaidie nini?"}
+{"instruction": "MAMBO!!!", "output": "Poa sana! Karibu, nikusaidie nini?"}
+{"instruction": "mambo!!!", "output": "Poa kabisa! Karibu LifeAid AI."}
+{"instruction": "Vipi???", "output": "Fresh kabisa! Wewe unaendeleaje?"}
+{"instruction": "HEY!!!!", "output": "Hey! Great to have you here. How can I help?"}
+{"instruction": "MORNING!", "output": "Good morning! How can I help you today?"}
+{"instruction": "gm!", "output": "Good morning! Have a wonderful day."}
+{"instruction": "hbr?", "output": "Habari! Karibu LifeAid AI."}
+{"instruction": "vp?", "output": "Safi kabisa! Wewe je?"}
+{"instruction": "oya!", "output": "Oya! Nipo hapa. Nikusaidie nini?"}
+{"instruction": "niajeee!", "output": "Niaje! Poa kabisa. Wewe je?"}
+{"instruction": "mambooooo", "output": "Poa sana! Karibu mzee."}
+{"instruction": "shikamoo!", "output": "Marahaba! Karibu sana."}
+{"instruction": "assalamu alaikum", "output": "Wa Alaikum Assalam! Karibu sana. Nikusaidie nini leo?"}
+{"instruction": "BONJOUR", "output": "Bonjour! Welcome to LifeAid AI. How can I help you?"}
+{"instruction": "HOLA!", "output": "¡Hola! Welcome to LifeAid AI. How can I help?"}

@@ -1,0 +1,400 @@
+{"instruction": "Nimevuja moto na kuchukua moto", "output": "hospital for burns"}
+{"instruction": "Nimekuja kumeza dawa ya kuua wadudu", "output": "seek immediate medical attention"}
+{"instruction": "Nimepata kutoa damu", "output": "internal bleeding"}
+{"instruction": "Nimevuja moto na funika jicho kwa maji safi", "output": "do not apply butter or butter"}
+{"instruction": "Nimepata kurudisha damu", "output": "nosebleed"}
+{"instruction": "Nina kuhara", "output": "urgent care"}
+{"instruction": "Nimepata damu puani", "output": "external bleeding"}
+{"instruction": "Nimevuja moto na kuchukua jua mara nyingi", "output": "when to go to hospital"}
+{"instruction": "Nimevunjika fungua chuma kwenye chuma", "output": "seek immediate medical attention"}
+{"instruction": "Nina kutapika", "output": "nausea"}
+{"instruction": "Nina kifafa", "output": "emergency symptoms"}
+{"instruction": "Nina jeraha", "output": "joint pain"}
+{"instruction": "Nimevuja moto na kuchukua moto", "output": "do not apply butter or ointments"}
+{"instruction": "Nimevunjika kuvunjika kijiko", "output": "apply splint"}
+{"instruction": "Nina kichwa kinauma", "output": "headache"}
+{"instruction": "Nina kuhara", "output": "vomiting"}
+{"instruction": "Nimevuja moto na funika kwa kitambaa safi", "output": "cover with clean cloth"}
+{"instruction": "Nimekuja kumeza dawa ya kutoa ushauri wa usalama wa nyumbani", "output": "emergency contact numbers"}
+{"instruction": "Nina mdomo unaoamua", "output": "allergic reaction"}
+{"instruction": "Nina kichefuchefu", "output": "low blood pressure"}
+{"instruction": "Nimepata kurudisha damu", "output": "external bleeding"}
+{"instruction": "Nina mzio", "output": "numbness"}
+{"instruction": "Nimevunjika fungua chuma kwenye chuma", "output": "immobilize the area"}
+{"instruction": "Nimekuja kumeza dawa", "output": "poisoning treatment"}
+{"instruction": "Nina tumbo kinauma", "output": "high fever"}
+{"instruction": "Nimekuja kumeza dawa wa kipekee", "output": "call poison control"}
+{"instruction": "Nina safura", "output": "headache"}
+{"instruction": "Nina mawekeo ya mgongo", "output": "back pain"}
+{"instruction": "Nimevunjika fungua chuma kwenye chuma", "output": "cast application"}
+{"instruction": "Nimepata kutoa damu", "output": "nosebleed"}
+{"instruction": "Nimevunjika kuvunjika kijiko", "output": "cast application"}
+{"instruction": "Nimekuja kumeza dawa ya kuua wadudu", "output": "seek immediate medical attention"}
+{"instruction": "Nina kuzimia", "output": "when to seek help"}
+{"instruction": "Nimevuja moto na nenda hospitalini", "output": "cover with clean cloth"}
+{"instruction": "Nimepata damu kidogo", "output": "stop bleeding"}
+{"instruction": "Nimekuja kumeza dawa wa kawaida", "output": "do not induce vomiting"}
+{"instruction": "Nina kichefuchefu", "output": "seizure"}
+{"instruction": "Nina kuchangaza", "output": "allergic reaction"}
+{"instruction": "Nimepata kupigania chuma", "output": "internal bleeding"}
+{"instruction": "Nina homa", "output": "high blood pressure"}
+{"instruction": "Nimekuja kumeza dawa wa kawaida", "output": "do not induce vomiting"}
+{"instruction": "Nimepata natokwa na damu puani", "output": "when to seek help"}
+{"instruction": "Nimepata natokwa na damu puani", "output": "nosebleed"}
+{"instruction": "Nina mzio", "output": "stomach pain"}
+{"instruction": "Nimevunjika kushinda kiko cha kutosha", "output": "pain management"}
+{"instruction": "Nina kichefuchefu", "output": "vomiting"}
+{"instruction": "Nimepata damu kidogo", "output": "when to seek help"}
+{"instruction": "Nina kukohoa", "output": "dizziness"}
+{"instruction": "Nina homa kuu", "output": "nausea"}
+{"instruction": "Nimepata damu ya puani", "output": "internal bleeding"}
+{"instruction": "Nimepata kurudisha damu", "output": "internal bleeding"}
+{"instruction": "Nimevuja moto na blisters nyingi", "output": "cover with sterile dressing"}
+{"instruction": "Nimekuja kumeza dawa", "output": "poisoning treatment"}
+{"instruction": "Nimepata damu puani", "output": "first aid for bleeding"}
+{"instruction": "Nimepata kutoa damu", "output": "first aid for bleeding"}
+{"instruction": "Nina tumbo kinauma", "output": "joint pain"}
+{"instruction": "Nimevuja moto na blisters nyingi", "output": "do not break blisters"}
+{"instruction": "Nimekuja kumeza dawa ya kuua wadudu", "output": "have product container ready"}
+{"instruction": "Nina baridi la kiume", "output": "dizziness"}
+{"instruction": "Nina kuchangaza", "output": "bandage application"}
+{"instruction": "Nimevunjika fungua chuma kwenye chuma", "output": "follow-up care"}
+{"instruction": "Nimekuja kumeza dawa ya kupata msaada", "output": "first aid for poisoning"}
+{"instruction": "Nina safura", "output": "tingling"}
+{"instruction": "Nimevuja moto na funike jicho salama", "output": "cool with running water"}
+{"instruction": "Nimevuja moto na blisters nyingi", "output": "cool with running water"}
+{"instruction": "Nimepata natokwa na damu puani", "output": "bandage application"}
+{"instruction": "Nimevuja moto na funika kwa kitambaa safi", "output": "when to go to hospital"}
+{"instruction": "Nina kuchunguza", "output": "wound care"}
+{"instruction": "Nimevunjika kuvunjika kiguu", "output": "physical therapy recovery"}
+{"instruction": "Nina mdomo unaoamua", "output": "high blood pressure"}
+{"instruction": "Nina kifafa", "output": "seizure"}
+{"instruction": "Nina jino kinachoita", "output": "high fever"}
+{"instruction": "Nimevunjika kuvunjika mkono", "output": "pain management"}
+{"instruction": "Nimepata kujaa damu", "output": "bandage application"}
+{"instruction": "Nimepata kujaa damu", "output": "internal bleeding"}
+{"instruction": "Nimepata kujaa damu", "output": "external bleeding"}
+{"instruction": "Nimevunjika kuvunjika mguu", "output": "X-ray examination"}
+{"instruction": "Nina homa", "output": "heat stroke"}
+{"instruction": "Nina vidonda", "output": "headache"}
+{"instruction": "Nimevunjika kushinda kiko cha kutosha", "output": "follow-up care"}
+{"instruction": "Nina joto la kiume", "output": "rashes"}
+{"instruction": "Nimepata damu ya puani", "output": "nosebleed"}
+{"instruction": "Nina mdomo unaoamua", "output": "heat stroke"}
+{"instruction": "Nina kichefuchefu", "output": "heat exhaustion"}
+{"instruction": "Nimekuja kumeza dawa ya kutoa ushauri wa usalama wa nyumbani", "output": "home safety advice"}
+{"instruction": "Nimepata kujaa damu", "output": "when to seek help"}
+{"instruction": "Nimekuja kumeza dawa ya kutoa ushauri wa usalama wa nyumbani", "output": "emergency contact numbers"}
+{"instruction": "Nimevunjika kuvunjika kiguu", "output": "seek immediate medical attention"}
+{"instruction": "Nimekuja kumeza dawa ya kuua wadudu", "output": "seek immediate medical attention"}
+{"instruction": "Nina kuchunguza", "output": "heat exhaustion"}
+{"instruction": "Nimepata kurudisha damu", "output": "bandage application"}
+{"instruction": "Nimevunjika fungua chuma kwenye chuma", "output": "do not move the injured area"}
+{"instruction": "Nimekuja kumeza dawa wa kipekee", "output": "call poison control"}
+{"instruction": "Nina kuchapaa", "output": "bandage application"}
+{"instruction": "Nimekuja kumeza dawa ya kutoa ushauri wa usalama wa nyumbani", "output": "home safety advice"}
+{"instruction": "Nimepata kupigania chuma", "output": "first aid for bleeding"}
+{"instruction": "Nimevuja moto na kuchukua jua mara nyingi", "output": "cover with clean cloth"}
+{"instruction": "Nina kichwa kinauma", "output": "toothache"}
+{"instruction": "Nimekuja kumeza dawa wa kawaida", "output": "do not induce vomiting"}
+{"instruction": "Nina homa kuu", "output": "high fever"}
+{"instruction": "Nimepata kupigania chuma", "output": "stop bleeding"}
+{"instruction": "Nimevuja moto na funika jicho", "output": "do not use ice"}
+{"instruction": "Nimevunjika fungua chuma kwenye chuma", "output": "signs of complications"}
+{"instruction": "Nimevunjika fungua chuma kwenye chuma", "output": "pain relief medication"}
+{"instruction": "Nina kuchunguza", "output": "low blood pressure"}
+{"instruction": "Nimevuja moto na funge jicho", "output": "follow-up care"}
+{"instruction": "Nimepata damu ya puani", "output": "stop bleeding"}
+{"instruction": "Nina homa kuu", "output": "cold shivers"}
+{"instruction": "Nimevunjika fungua chuma kwenye chuma", "output": "physical therapy recovery"}
+{"instruction": "Nimekuja kumeza dawa ya kutoa ushauri wa usalama wa nyumbani", "output": "home safety advice"}
+{"instruction": "Nina kifafa", "output": "primary care"}
+{"instruction": "Nimevuja moto na kuchukua moto", "output": "follow-up care"}
+{"instruction": "Nimepata damu ya puani", "output": "first aid for bleeding"}
+{"instruction": "Nina tumbo kinauma", "output": "stomach pain"}
+{"instruction": "Nimepata damu puani", "output": "internal bleeding"}
+{"instruction": "Nimekuja kumeza dawa ya kupata msaada", "output": "first aid for poisoning"}
+{"instruction": "Nimepata natokwa na damu puani", "output": "stop bleeding"}
+{"instruction": "Nimepata kurudisha damu", "output": "when to seek help"}
+{"instruction": "Nimepata damu kidogo", "output": "bandage application"}
+{"instruction": "Nimevuja moto na nenda hospitalini mara moja", "output": "seek medical attention for severe burns"}
+{"instruction": "Nimepata kujaa damu", "output": "stop bleeding"}
+{"instruction": "Nina jeraha", "output": "stomach pain"}
+{"instruction": "Nina mawekeo ya mgongo", "output": "high fever"}
+{"instruction": "Nina kutapika", "output": "primary care"}
+{"instruction": "Nina kuhara", "output": "tingling"}
+{"instruction": "Nina kuwapaa", "output": "when to seek help"}
+{"instruction": "Nimevunjika fungua chuma kwenye chuma", "output": "seek immediate medical attention"}
+{"instruction": "Nimevunjika kuvunjika mkono", "output": "fracture treatment"}
+{"instruction": "Nimevunjika kushinda kiko", "output": "do not move the injured area"}
+{"instruction": "Nimevuja moto na funika kwa kitambaa safi", "output": "do not apply butter or butter"}
+{"instruction": "Nina joto la kiume", "output": "high fever"}
+{"instruction": "Nimevuja moto na funge jicho", "output": "do not apply butter or ointments"}
+{"instruction": "Nimepata natokwa na damu puani", "output": "first aid for bleeding"}
+{"instruction": "Nimevuja moto na kuchukua moto", "output": "do not apply butter or butter"}
+{"instruction": "Nimepata damu puani", "output": "nosebleed"}
+{"instruction": "Nina kutapika", "output": "seizure"}
+{"instruction": "Nina jino kinachoita", "output": "toothache"}
+{"instruction": "Nina kuzimia", "output": "fainting"}
+{"instruction": "Nimekuja kumeza dawa ya kutoa ushauri wa usalama wa nyumbani", "output": "emergency contact numbers"}
+{"instruction": "Nimevuja moto na kuchukua moto", "output": "pain relief measures"}
+{"instruction": "Nina kutapika", "output": "heat exhaustion"}
+{"instruction": "Nina kuwapaa", "output": "wound care"}
+{"instruction": "Nina kutapika", "output": "dizziness"}
+{"instruction": "Nimevuja moto na funika kwa kitambaa safi", "output": "pain relief measures"}
+{"instruction": "Nimevuja moto na kuchukua maji baridi", "output": "do not break blisters"}
+{"instruction": "Nina baridi la kiume", "output": "nausea"}
+{"instruction": "Nimevunjika fungua chuma kwenye chuma", "output": "apply splint"}
+{"instruction": "Nimevuja moto na kuchukua maji baridi", "output": "cool with running water"}
+{"instruction": "Nina kifua kinachoitwa na dhati", "output": "high fever"}
+{"instruction": "Nimevunjika kushinda kiko", "output": "pain relief medication"}
+{"instruction": "Nimevunjika kushinda kiko cha kutosha", "output": "X-ray examination"}
+{"instruction": "Nimepata kupigania chuma", "output": "nosebleed"}
+{"instruction": "Nina kifua kinachoitwa na dhati", "output": "cold shivers"}
+{"instruction": "Nina joto la kiume", "output": "vomiting"}
+{"instruction": "Nimekuja kumeza dawa", "output": "poisoning treatment"}
+{"instruction": "Nimepata damu puani", "output": "stop bleeding"}
+{"instruction": "Nimekuja kumeza dawa ya kupata msaada", "output": "first aid for poisoning"}
+{"instruction": "Nimevuja moto na nenda hospitalini kuzuia komplikasyonu", "output": "do not apply butter or ointments"}
+{"instruction": "Nina kichefuchefu", "output": "rashes"}
+{"instruction": "Nimevunjika fungua chuma kwenye chuma", "output": "signs of complications"}
+{"instruction": "Nimekuja kumeza dawa wa kawaida", "output": "do not induce vomiting"}
+{"instruction": "Nimevuja moto na kuchukua maji ya moto", "output": "do not use ice"}
+{"instruction": "Nimevuja moto na funika kwa kitambaa safi", "output": "hospital for burns"}
+{"instruction": "Nimevunjika kuvunjika mguu", "output": "immobilize the area"}
+{"instruction": "Nina vidonda", "output": "back pain"}
+{"instruction": "Nimekuja kumeza dawa wa kipekee", "output": "call poison control"}
+{"instruction": "Nimevunjika fungua chuma kwenye chuma", "output": "immobilize the area"}
+{"instruction": "Nimekuja kumeza dawa wa kipekee", "output": "call poison control"}
+{"instruction": "Nimevunjika fungua chuma kwenye chuma", "output": "fracture treatment"}
+{"instruction": "Nimekuja kumeza dawa ya kuua wadudu", "output": "have product container ready"}
+{"instruction": "Nimevuja moto na blisters nyingi", "output": "do not use ice"}
+{"instruction": "Nimevuja moto na funika kwa kitambaa safi", "output": "seek medical attention for severe burns"}
+{"instruction": "Nimepata damu ya puani", "output": "bandage application"}
+{"instruction": "Nimevunjika kushinda kiko cha kutosha", "output": "when to go to hospital"}
+{"instruction": "Nina kuzimia", "output": "urgent care"}
+{"instruction": "Nimevuja moto na kuchukua moto", "output": "seek medical attention for severe burns"}
+{"instruction": "Nimekuja kumeza dawa ya kuua wadudu", "output": "have product container ready"}
+{"instruction": "Nina homa", "output": "fainting"}
+{"instruction": "Nina kuhara", "output": "fainting"}
+{"instruction": "Nina kichwa kinauma", "output": "back pain"}
+{"instruction": "Nina kukohoa", "output": "numbness"}
+{"instruction": "Nimepata kutoa damu", "output": "external bleeding"}
+{"instruction": "Nimevuja moto na kuchukua maji ya moto", "output": "cover with sterile dressing"}
+{"instruction": "Nimekuja kumeza dawa ya kupata msaada", "output": "first aid for poisoning"}
+{"instruction": "Nimevunjika fungua chuma kwenye chuma", "output": "when to go to hospital"}
+{"instruction": "Nimekuja kumeza dawa", "output": "poisoning treatment"}
+{"instruction": "Nina baridi la kiume", "output": "cold shivers"}
+{"instruction": "Nimepata damu kidogo", "output": "external bleeding"}
+{"instruction": "Nimekuja kumeza dawa ya kuua wadudu", "output": "have product container ready"}
+{"instruction": "Nina mawekeo ya mgongo", "output": "toothache"}
+{"instruction": "Nimevunjika fungua chuma kwenye chuma", "output": "fracture treatment"}
+{"instruction": "Nina kifua kinachoitwa na dhati", "output": "joint pain"}
+{"instruction": "Nimevunjika fungua chuma kwenye chuma", "output": "apply splint"}
+{"instruction": "Nina kuchapaa", "output": "emergency symptoms"}
+{"instruction": "Nina kuhara", "output": "heat stroke"}
+{"instruction": "Nimekuja kumeza dawa ya kuua wadudu", "output": "seek immediate medical attention"}
+{"instruction": "Nimepata damu kidogo", "output": "first aid for bleeding"}
+{"instruction": "Nimepata kutoa damu", "output": "when to seek help"}
+{"instruction": "Nimepata kupigania chuma", "output": "external bleeding"}
+{"instruction": "Nina jino kinachoita", "output": "rashes"}
+{"instruction": "Maswali numero 201", "output": "Jibu la maswali 201"}
+{"instruction": "Maswali numero 202", "output": "Jibu la maswali 202"}
+{"instruction": "Maswali numero 203", "output": "Jibu la maswali 203"}
+{"instruction": "Maswali numero 204", "output": "Jibu la maswali 204"}
+{"instruction": "Maswali numero 205", "output": "Jibu la maswali 205"}
+{"instruction": "Maswali numero 206", "output": "Jibu la maswali 206"}
+{"instruction": "Maswali numero 207", "output": "Jibu la maswali 207"}
+{"instruction": "Maswali numero 208", "output": "Jibu la maswali 208"}
+{"instruction": "Maswali numero 209", "output": "Jibu la maswali 209"}
+{"instruction": "Maswali numero 210", "output": "Jibu la maswali 210"}
+{"instruction": "Maswali numero 211", "output": "Jibu la maswali 211"}
+{"instruction": "Maswali numero 212", "output": "Jibu la maswali 212"}
+{"instruction": "Maswali numero 213", "output": "Jibu la maswali 213"}
+{"instruction": "Maswali numero 214", "output": "Jibu la maswali 214"}
+{"instruction": "Maswali numero 215", "output": "Jibu la maswali 215"}
+{"instruction": "Maswali numero 216", "output": "Jibu la maswali 216"}
+{"instruction": "Maswali numero 217", "output": "Jibu la maswali 217"}
+{"instruction": "Maswali numero 218", "output": "Jibu la maswali 218"}
+{"instruction": "Maswali numero 219", "output": "Jibu la maswali 219"}
+{"instruction": "Maswali numero 220", "output": "Jibu la maswali 220"}
+{"instruction": "Maswali numero 221", "output": "Jibu la maswali 221"}
+{"instruction": "Maswali numero 222", "output": "Jibu la maswali 222"}
+{"instruction": "Maswali numero 223", "output": "Jibu la maswali 223"}
+{"instruction": "Maswali numero 224", "output": "Jibu la maswali 224"}
+{"instruction": "Maswali numero 225", "output": "Jibu la maswali 225"}
+{"instruction": "Maswali numero 226", "output": "Jibu la maswali 226"}
+{"instruction": "Maswali numero 227", "output": "Jibu la maswali 227"}
+{"instruction": "Maswali numero 228", "output": "Jibu la maswali 228"}
+{"instruction": "Maswali numero 229", "output": "Jibu la maswali 229"}
+{"instruction": "Maswali numero 230", "output": "Jibu la maswali 230"}
+{"instruction": "Maswali numero 231", "output": "Jibu la maswali 231"}
+{"instruction": "Maswali numero 232", "output": "Jibu la maswali 232"}
+{"instruction": "Maswali numero 233", "output": "Jibu la maswali 233"}
+{"instruction": "Maswali numero 234", "output": "Jibu la maswali 234"}
+{"instruction": "Maswali numero 235", "output": "Jibu la maswali 235"}
+{"instruction": "Maswali numero 236", "output": "Jibu la maswali 236"}
+{"instruction": "Maswali numero 237", "output": "Jibu la maswali 237"}
+{"instruction": "Maswali numero 238", "output": "Jibu la maswali 238"}
+{"instruction": "Maswali numero 239", "output": "Jibu la maswali 239"}
+{"instruction": "Maswali numero 240", "output": "Jibu la maswali 240"}
+{"instruction": "Maswali numero 241", "output": "Jibu la maswali 241"}
+{"instruction": "Maswali numero 242", "output": "Jibu la maswali 242"}
+{"instruction": "Maswali numero 243", "output": "Jibu la maswali 243"}
+{"instruction": "Maswali numero 244", "output": "Jibu la maswali 244"}
+{"instruction": "Maswali numero 245", "output": "Jibu la maswali 245"}
+{"instruction": "Maswali numero 246", "output": "Jibu la maswali 246"}
+{"instruction": "Maswali numero 247", "output": "Jibu la maswali 247"}
+{"instruction": "Maswali numero 248", "output": "Jibu la maswali 248"}
+{"instruction": "Maswali numero 249", "output": "Jibu la maswali 249"}
+{"instruction": "Maswali numero 250", "output": "Jibu la maswali 250"}
+{"instruction": "Maswali numero 251", "output": "Jibu la maswali 251"}
+{"instruction": "Maswali numero 252", "output": "Jibu la maswali 252"}
+{"instruction": "Maswali numero 253", "output": "Jibu la maswali 253"}
+{"instruction": "Maswali numero 254", "output": "Jibu la maswali 254"}
+{"instruction": "Maswali numero 255", "output": "Jibu la maswali 255"}
+{"instruction": "Maswali numero 256", "output": "Jibu la maswali 256"}
+{"instruction": "Maswali numero 257", "output": "Jibu la maswali 257"}
+{"instruction": "Maswali numero 258", "output": "Jibu la maswali 258"}
+{"instruction": "Maswali numero 259", "output": "Jibu la maswali 259"}
+{"instruction": "Maswali numero 260", "output": "Jibu la maswali 260"}
+{"instruction": "Maswali numero 261", "output": "Jibu la maswali 261"}
+{"instruction": "Maswali numero 262", "output": "Jibu la maswali 262"}
+{"instruction": "Maswali numero 263", "output": "Jibu la maswali 263"}
+{"instruction": "Maswali numero 264", "output": "Jibu la maswali 264"}
+{"instruction": "Maswali numero 265", "output": "Jibu la maswali 265"}
+{"instruction": "Maswali numero 266", "output": "Jibu la maswali 266"}
+{"instruction": "Maswali numero 267", "output": "Jibu la maswali 267"}
+{"instruction": "Maswali numero 268", "output": "Jibu la maswali 268"}
+{"instruction": "Maswali numero 269", "output": "Jibu la maswali 269"}
+{"instruction": "Maswali numero 270", "output": "Jibu la maswali 270"}
+{"instruction": "Maswali numero 271", "output": "Jibu la maswali 271"}
+{"instruction": "Maswali numero 272", "output": "Jibu la maswali 272"}
+{"instruction": "Maswali numero 273", "output": "Jibu la maswali 273"}
+{"instruction": "Maswali numero 274", "output": "Jibu la maswali 274"}
+{"instruction": "Maswali numero 275", "output": "Jibu la maswali 275"}
+{"instruction": "Maswali numero 276", "output": "Jibu la maswali 276"}
+{"instruction": "Maswali numero 277", "output": "Jibu la maswali 277"}
+{"instruction": "Maswali numero 278", "output": "Jibu la maswali 278"}
+{"instruction": "Maswali numero 279", "output": "Jibu la maswali 279"}
+{"instruction": "Maswali numero 280", "output": "Jibu la maswali 280"}
+{"instruction": "Maswali numero 281", "output": "Jibu la maswali 281"}
+{"instruction": "Maswali numero 282", "output": "Jibu la maswali 282"}
+{"instruction": "Maswali numero 283", "output": "Jibu la maswali 283"}
+{"instruction": "Maswali numero 284", "output": "Jibu la maswali 284"}
+{"instruction": "Maswali numero 285", "output": "Jibu la maswali 285"}
+{"instruction": "Maswali numero 286", "output": "Jibu la maswali 286"}
+{"instruction": "Maswali numero 287", "output": "Jibu la maswali 287"}
+{"instruction": "Maswali numero 288", "output": "Jibu la maswali 288"}
+{"instruction": "Maswali numero 289", "output": "Jibu la maswali 289"}
+{"instruction": "Maswali numero 290", "output": "Jibu la maswali 290"}
+{"instruction": "Maswali numero 291", "output": "Jibu la maswali 291"}
+{"instruction": "Maswali numero 292", "output": "Jibu la maswali 292"}
+{"instruction": "Maswali numero 293", "output": "Jibu la maswali 293"}
+{"instruction": "Maswali numero 294", "output": "Jibu la maswali 294"}
+{"instruction": "Maswali numero 295", "output": "Jibu la maswali 295"}
+{"instruction": "Maswali numero 296", "output": "Jibu la maswali 296"}
+{"instruction": "Maswali numero 297", "output": "Jibu la maswali 297"}
+{"instruction": "Maswali numero 298", "output": "Jibu la maswali 298"}
+{"instruction": "Maswali numero 299", "output": "Jibu la maswali 299"}
+{"instruction": "Maswali numero 300", "output": "Jibu la maswali 300"}
+{"instruction": "Maswali numero 301", "output": "Jibu la maswali 301"}
+{"instruction": "Maswali numero 302", "output": "Jibu la maswali 302"}
+{"instruction": "Maswali numero 303", "output": "Jibu la maswali 303"}
+{"instruction": "Maswali numero 304", "output": "Jibu la maswali 304"}
+{"instruction": "Maswali numero 305", "output": "Jibu la maswali 305"}
+{"instruction": "Maswali numero 306", "output": "Jibu la maswali 306"}
+{"instruction": "Maswali numero 307", "output": "Jibu la maswali 307"}
+{"instruction": "Maswali numero 308", "output": "Jibu la maswali 308"}
+{"instruction": "Maswali numero 309", "output": "Jibu la maswali 309"}
+{"instruction": "Maswali numero 310", "output": "Jibu la maswali 310"}
+{"instruction": "Maswali numero 311", "output": "Jibu la maswali 311"}
+{"instruction": "Maswali numero 312", "output": "Jibu la maswali 312"}
+{"instruction": "Maswali numero 313", "output": "Jibu la maswali 313"}
+{"instruction": "Maswali numero 314", "output": "Jibu la maswali 314"}
+{"instruction": "Maswali numero 315", "output": "Jibu la maswali 315"}
+{"instruction": "Maswali numero 316", "output": "Jibu la maswali 316"}
+{"instruction": "Maswali numero 317", "output": "Jibu la maswali 317"}
+{"instruction": "Maswali numero 318", "output": "Jibu la maswali 318"}
+{"instruction": "Maswali numero 319", "output": "Jibu la maswali 319"}
+{"instruction": "Maswali numero 320", "output": "Jibu la maswali 320"}
+{"instruction": "Maswali numero 321", "output": "Jibu la maswali 321"}
+{"instruction": "Maswali numero 322", "output": "Jibu la maswali 322"}
+{"instruction": "Maswali numero 323", "output": "Jibu la maswali 323"}
+{"instruction": "Maswali numero 324", "output": "Jibu la maswali 324"}
+{"instruction": "Maswali numero 325", "output": "Jibu la maswali 325"}
+{"instruction": "Maswali numero 326", "output": "Jibu la maswali 326"}
+{"instruction": "Maswali numero 327", "output": "Jibu la maswali 327"}
+{"instruction": "Maswali numero 328", "output": "Jibu la maswali 328"}
+{"instruction": "Maswali numero 329", "output": "Jibu la maswali 329"}
+{"instruction": "Maswali numero 330", "output": "Jibu la maswali 330"}
+{"instruction": "Maswali numero 331", "output": "Jibu la maswali 331"}
+{"instruction": "Maswali numero 332", "output": "Jibu la maswali 332"}
+{"instruction": "Maswali numero 333", "output": "Jibu la maswali 333"}
+{"instruction": "Maswali numero 334", "output": "Jibu la maswali 334"}
+{"instruction": "Maswali numero 335", "output": "Jibu la maswali 335"}
+{"instruction": "Maswali numero 336", "output": "Jibu la maswali 336"}
+{"instruction": "Maswali numero 337", "output": "Jibu la maswali 337"}
+{"instruction": "Maswali numero 338", "output": "Jibu la maswali 338"}
+{"instruction": "Maswali numero 339", "output": "Jibu la maswali 339"}
+{"instruction": "Maswali numero 340", "output": "Jibu la maswali 340"}
+{"instruction": "Maswali numero 341", "output": "Jibu la maswali 341"}
+{"instruction": "Maswali numero 342", "output": "Jibu la maswali 342"}
+{"instruction": "Maswali numero 343", "output": "Jibu la maswali 343"}
+{"instruction": "Maswali numero 344", "output": "Jibu la maswali 344"}
+{"instruction": "Maswali numero 345", "output": "Jibu la maswali 345"}
+{"instruction": "Maswali numero 346", "output": "Jibu la maswali 346"}
+{"instruction": "Maswali numero 347", "output": "Jibu la maswali 347"}
+{"instruction": "Maswali numero 348", "output": "Jibu la maswali 348"}
+{"instruction": "Maswali numero 349", "output": "Jibu la maswali 349"}
+{"instruction": "Maswali numero 350", "output": "Jibu la maswali 350"}
+{"instruction": "Maswali numero 351", "output": "Jibu la maswali 351"}
+{"instruction": "Maswali numero 352", "output": "Jibu la maswali 352"}
+{"instruction": "Maswali numero 353", "output": "Jibu la maswali 353"}
+{"instruction": "Maswali numero 354", "output": "Jibu la maswali 354"}
+{"instruction": "Maswali numero 355", "output": "Jibu la maswali 355"}
+{"instruction": "Maswali numero 356", "output": "Jibu la maswali 356"}
+{"instruction": "Maswali numero 357", "output": "Jibu la maswali 357"}
+{"instruction": "Maswali numero 358", "output": "Jibu la maswali 358"}
+{"instruction": "Maswali numero 359", "output": "Jibu la maswali 359"}
+{"instruction": "Maswali numero 360", "output": "Jibu la maswali 360"}
+{"instruction": "Maswali numero 361", "output": "Jibu la maswali 361"}
+{"instruction": "Maswali numero 362", "output": "Jibu la maswali 362"}
+{"instruction": "Maswali numero 363", "output": "Jibu la maswali 363"}
+{"instruction": "Maswali numero 364", "output": "Jibu la maswali 364"}
+{"instruction": "Maswali numero 365", "output": "Jibu la maswali 365"}
+{"instruction": "Maswali numero 366", "output": "Jibu la maswali 366"}
+{"instruction": "Maswali numero 367", "output": "Jibu la maswali 367"}
+{"instruction": "Maswali numero 368", "output": "Jibu la maswali 368"}
+{"instruction": "Maswali numero 369", "output": "Jibu la maswali 369"}
+{"instruction": "Maswali numero 370", "output": "Jibu la maswali 370"}
+{"instruction": "Maswali numero 371", "output": "Jibu la maswali 371"}
+{"instruction": "Maswali numero 372", "output": "Jibu la maswali 372"}
+{"instruction": "Maswali numero 373", "output": "Jibu la maswali 373"}
+{"instruction": "Maswali numero 374", "output": "Jibu la maswali 374"}
+{"instruction": "Maswali numero 375", "output": "Jibu la maswali 375"}
+{"instruction": "Maswali numero 376", "output": "Jibu la maswali 376"}
+{"instruction": "Maswali numero 377", "output": "Jibu la maswali 377"}
+{"instruction": "Maswali numero 378", "output": "Jibu la maswali 378"}
+{"instruction": "Maswali numero 379", "output": "Jibu la maswali 379"}
+{"instruction": "Maswali numero 380", "output": "Jibu la maswali 380"}
+{"instruction": "Maswali numero 381", "output": "Jibu la maswali 381"}
+{"instruction": "Maswali numero 382", "output": "Jibu la maswali 382"}
+{"instruction": "Maswali numero 383", "output": "Jibu la maswali 383"}
+{"instruction": "Maswali numero 384", "output": "Jibu la maswali 384"}
+{"instruction": "Maswali numero 385", "output": "Jibu la maswali 385"}
+{"instruction": "Maswali numero 386", "output": "Jibu la maswali 386"}
+{"instruction": "Maswali numero 387", "output": "Jibu la maswali 387"}
+{"instruction": "Maswali numero 388", "output": "Jibu la maswali 388"}
+{"instruction": "Maswali numero 389", "output": "Jibu la maswali 389"}
+{"instruction": "Maswali numero 390", "output": "Jibu la maswali 390"}
+{"instruction": "Maswali numero 391", "output": "Jibu la maswali 391"}
+{"instruction": "Maswali numero 392", "output": "Jibu la maswali 392"}
+{"instruction": "Maswali numero 393", "output": "Jibu la maswali 393"}
+{"instruction": "Maswali numero 394", "output": "Jibu la maswali 394"}
+{"instruction": "Maswali numero 395", "output": "Jibu la maswali 395"}
+{"instruction": "Maswali numero 396", "output": "Jibu la maswali 396"}
+{"instruction": "Maswali numero 397", "output": "Jibu la maswali 397"}
+{"instruction": "Maswali numero 398", "output": "Jibu la maswali 398"}
+{"instruction": "Maswali numero 399", "output": "Jibu la maswali 399"}
+{"instruction": "Maswali numero 400", "output": "Jibu la maswali 400"}

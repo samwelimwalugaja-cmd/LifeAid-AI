@@ -1,0 +1,22 @@
+# Python / virtual environments
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+
+# Secrets
+.env
+*.secret
+
+# Local model weights
+models/
+
+# Backups / generated files
+*.bak
+*.broken
+backup/
+backup2/
+output*.txt
+debug.txt

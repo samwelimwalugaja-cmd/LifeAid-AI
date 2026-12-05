@@ -1,0 +1,8 @@
+llm-forge-new
+flask
+torch
+transformers
+datasets
+accelerate
+langdetect
+rapidfuzz
